@@ -12,7 +12,7 @@ async function openQueue(){
   }
   if(!response.ok)throw Error()
   const info=await response.json(),target=new URL(info.url)
-  if(target.protocol!=='https:'||!target.hostname.endsWith('.trycloudflare.com')||target.username||target.password||target.port)throw Error()
+  if(target.protocol!=='https:'||!(target.hostname.endsWith('.trycloudflare.com')||target.hostname==='djparty.tail8ebdfc.ts.net')||target.username||target.password||target.port)throw Error()
   target.pathname='/';target.search='';target.hash=''
   // Personal transfer links stay tied to the original host and are never forwarded.
   link.href=target.href;link.hidden=false
